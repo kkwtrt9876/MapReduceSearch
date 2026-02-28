@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+bin/
+logs/
+input/
+output/
+*.txt
+!data/query.txt
+*.csv
+!data/reduced_records.csv
